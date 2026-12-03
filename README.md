@@ -1,7 +1,7 @@
 # ExpNo:10 Implementation of Classical Planning Algorithm
 # Name : Nanthikashree T
 # Reg no : 212225040274
-# a-Date : 3-12-2026
+# Date : 3-12-2026
 # Algorithm or Steps Involved:
 <ol>
   <li>Define the initial state</li>
